@@ -92,7 +92,7 @@
 * `kvm` [RamNode](https://ramnode.com/)
 * `kvm` [DigitalOcean](https://www.digitalocean.com) ([How-To](https://www.going-flying.com/blog/openbsd-on-digitalocean.html))
 * `kvm` [Vultr](https://www.vultr.com/docs/setup-openbsd)
-* `kvm` [Hetzner](https://wiki.hetzner.de/index.php/OpenBSD)
+* `kvm` [Hetzner Cloud ARM64](https://www.blunix.com/blog/how-to-install-openbsd-on-hetzner-cloud-servers.html)
 * `kvm` [BuyVM](https://buyvm.net/operating-systems/bsd-family/)
 * `kvm` [Exoscale](https://exoscale.com/)
 * `kvm` [BoxyBSD](https://boxybsd.com/)
